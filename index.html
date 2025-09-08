@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма зворотнього зв'язку</title>
+</head>
+<body> <!-- Варінт2-->
+    <header>
+        <h1>Форма зворотнього зв'язку</h1>
+    </header>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 3px;
+            padding: 3px;
+            background-color: #b2f7b7;
+        }
+        header {
+            background-color: #4CAF50;
+            color: rgb(250, 144, 144);
+            padding: 10px 0;
+            text-align: center;
+        }
+        main {
+            padding: 22px;
+        }
+        label {
+            display: block;
+            margin-top: 11px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 7px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 10px;
+            padding: 11px 15px;
+            background-color: #8cee8f;
+            color: rgb(206, 145, 145);
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        </style>
+    <main>
+        <form action="nofile.php" method="post">
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" required>
+            <br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+            <label for="number">Номер</label>
+            <input type="tel" id="number" name="number" required>
+            <br>
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" required></textarea>
+            <label for="theme">Виберіть тему повідомлення:</label>
+            <select id="theme" name="theme">
+                <option value="option1">Тема 1</option>
+                <option value="option2">Тема 2</option>
+                <option value="option3">Тема 3</option>
+            </select>
+            <br>
+            <label for="date">Виберіть дату:</label>
+            <input type="date" id="date" name="date">
+            </form>
+            
+
+    </main>
+    <footer>
+
+    </footer>
+
+
+</html>
